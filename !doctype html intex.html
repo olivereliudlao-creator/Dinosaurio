@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dinosaurios — Proyecto Escolar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#2b6cb0;
+      --muted:#666;
+      --bg:#f7fbff;
+      --card:#ffffff;
+      --radius:14px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#111;line-height:1.45}
+    header{background:linear-gradient(90deg,var(--accent),#4aa3d9);color:white;padding:24px 16px}
+    .container{max-width:1000px;margin:0 auto;padding:20px}
+    nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600}
+    nav a:hover{background:rgba(255,255,255,0.12)}
+    h1{margin:8px 0 4px;font-size:28px}
+    p.lead{opacity:0.95;margin:0}
+
+    main{padding:28px 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+    .card{background:var(--card);border-radius:var(--radius);padding:14px;box-shadow:0 6px 18px rgba(0,0,0,0.06);}
+    .hero{display:grid;grid-template-columns:1fr;gap:16px;align-items:center}
+    .hero .intro{padding:14px}
+    .dino-image{width:100%;height:220px;object-fit:cover;border-radius:10px}
+    .dino-title{display:flex;justify-content:space-between;align-items:center;margin:8px 0}
+    .dino-title h2{margin:0;font-size:18px}
+    .muted{color:var(--muted);font-size:14px}
+    .facts{margin-top:8px}
+    ul{margin:8px 0 0 18px}
+    footer{padding:18px 0;text-align:center;color:var(--muted);font-size:14px}
+
+    /* small helpers */
+    .backtop{display:inline-block;margin-top:12px;padding:8px 12px;border-radius:12px;background:#e8f4ff;border:1px solid #d2e9ff;text-decoration:none;color:var(--accent);font-weight:600}
+
+    /* responsive header nav at top-right */
+    .nav-wrap{display:flex;justify-content:space-between;align-items:center}
+    @media(min-width:720px){
+      .hero{grid-template-columns:1fr 340px}
+      .dino-image{height:260px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <div>
+        <h1>Proyecto: Dinosaurios</h1>
+        <p class="lead">Una página escolar con 4 especies: T. rex, Velociraptor, Triceratops y Spinosaurus.</p>
+      </div>
+      <nav aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#t-rex">Tiranosaurio rex</a>
+        <a href="#velociraptor">Velociraptor</a>
+        <a href="#triceratops">Triceratops</a>
+        <a href="#spinosaurus">Spinosaurus</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- INICIO -->
+    <section id="inicio" class="card hero">
+      <div class="intro">
+        <h2>Inicio</h2>
+        <p class="muted">Bienvenido a este mini sitio sobre dinosaurios. Aquí encontrarás información breve y clara sobre cuatro especies famosas. Integrantes: Sofía Lao, Karla Carofiles, Yorelis Menchaca, Mickael Arauz.</p>
+        <a class="backtop" href="#">Ir arriba</a>
+      </div>
+      <div>
+        <!-- Imagen de portada - reemplaza el src por tu imagen -->
+        <img src="images/portada.jpg" alt="Ilustración de dinosaurios" class="dino-image">
+      </div>
+    </section>
+
+    <!-- T. REX -->
+    <section id="t-rex" class="card" style="margin-top:18px">
+      <div class="grid">
+        <div>
+          <img src="images/t-rex.jpg" alt="Tiranosaurio rex" class="dino-image">
+        </div>
+        <div>
+          <div class="dino-title">
+            <h2>Tiranosaurio rex</h2>
+            <span class="muted">Periodo: Cretácico superior</span>
+          </div>
+          <p>El T. rex fue uno de los carnívoros más grandes que existieron. Tenía una enorme cabeza con mandíbulas potentes y dientes robustos diseñados para triturar huesos.</p>
+          <div class="facts">
+            <strong>Datos rápidos:</strong>
+            <ul>
+              <li>Tamaño aproximado: hasta 12 m de longitud.</li>
+              <li>Dieta: carnívoro.</li>
+              <li>Ubicación de restos: América del Norte.</li>
+            </ul>
+          </div>
+          <a class="backtop" href="#inicio">Volver al inicio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VELOCIRAPTOR -->
+    <section id="velociraptor" class="card" style="margin-top:18px">
+      <div class="grid">
+        <div>
+          <img src="images/velociraptor.jpg" alt="Velociraptor" class="dino-image">
+        </div>
+        <div>
+          <div class="dino-title">
+            <h2>Velociraptor</h2>
+            <span class="muted">Periodo: Cretácico</span>
+          </div>
+          <p>El velociraptor era más pequeño de lo que muestran muchas películas: probablemente del tamaño de un perro grande y cubierto de plumas. Era ágil y un depredador oportunista.</p>
+          <div class="facts">
+            <strong>Datos rápidos:</strong>
+            <ul>
+              <li>Tamaño aproximado: 1.5–2 m de longitud.</li>
+              <li>Dieta: carnívoro (pequeños animales y carroña).</li>
+              <li>Ubicación de restos: Asia central (Mongolia).</li>
+            </ul>
+          </div>
+          <a class="backtop" href="#inicio">Volver al inicio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRICERATOPS -->
+    <section id="triceratops" class="card" style="margin-top:18px">
+      <div class="grid">
+        <div>
+          <img src="images/triceratops.jpg" alt="Triceratops" class="dino-image">
+        </div>
+        <div>
+          <div class="dino-title">
+            <h2>Triceratops</h2>
+            <span class="muted">Periodo: Cretácico superior</span>
+          </div>
+          <p>El Triceratops es famoso por sus tres cuernos y un gran volante óseo detrás de su cráneo. Era herbívoro y pudo usar sus cuernos para defenderse de depredadores.</p>
+          <div class="facts">
+            <strong>Datos rápidos:</strong>
+            <ul>
+              <li>Tamaño aproximado: 7–9 m de longitud.</li>
+              <li>Dieta: herbívoro.</li>
+              <li>Ubicación de restos: América del Norte.</li>
+            </ul>
+          </div>
+          <a class="backtop" href="#inicio">Volver al inicio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPINOSAURUS -->
+    <section id="spinosaurus" class="card" style="margin-top:18px">
+      <div class="grid">
+        <div>
+          <img src="images/spinosaurus.jpg" alt="Spinosaurus" class="dino-image">
+        </div>
+        <div>
+          <div class="dino-title">
+            <h2>Spinosaurus</h2>
+            <span class="muted">Periodo: Cretácico</span>
+          </div>
+          <p>El Spinosaurus es conocido por la gran vela en su espalda. Algunos estudios sugieren que pasaba mucho tiempo en ambientes acuáticos y que se alimentaba también de peces.</p>
+          <div class="facts">
+            <strong>Datos rápidos:</strong>
+            <ul>
+              <li>Tamaño aproximado: podía superar los 12 m.</li>
+              <li>Dieta: piscívoro y carnívoro.</li>
+              <li>Ubicación de restos: Norte de África.</li>
+            </ul>
+          </div>
+          <a class="backtop" href="#inicio">Volver al inicio</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <small>Proyecto escolar — Página creada por Sofía. Puedes editar las imágenes en la carpeta <code>images/</code> y los textos dentro de cada &lt;section&gt;.</small>
+    </div>
+  </footer>
+
+</body>
+</html>
